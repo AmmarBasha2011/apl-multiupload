@@ -1,0 +1,20 @@
+{
+  "name": "multiupload",
+  "package": "django-multiupload",
+  "version": "1.0.0",
+  "title": "مكتبة multiupload للغة APL",
+  "description": "مكتبة multiupload للغة APL. كلمات عربية للغة APL تلف حزمة multiupload.",
+  "entry": "multiupload_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-multiupload"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "multiupload"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-multiupload"
+}
