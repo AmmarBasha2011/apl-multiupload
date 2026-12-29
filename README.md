@@ -1,3 +1,5 @@
+Last updated: 2026-12-13
+
 # مكتبة multiupload للغة APL
 
 مكتبة multiupload للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `multiupload`.
